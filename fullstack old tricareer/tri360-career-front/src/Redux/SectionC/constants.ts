@@ -1,0 +1,17 @@
+export enum SectionActionTypes {
+  SECTION_RESPONSE_SUCCESS = '@@SECTION/SECTION_RESPONSE_SUCCESS',
+  SECTION_RESPONSE_ERROR = '@@SECTION/SECTION_RESPONSE_ERROR',
+  FETCH_SECTION = '@@section/FETCH_SECTION',
+  FETCH_SECTIONBYID = '@@section/FETCH_SECTIONBYID',
+  POST_SECTION = '@@section/POST_SECTION',
+  PUT_SECTION = '@@section/PUT_SECTION',
+  CURRENT_SECTION_ID = '@@section/CURRENT_SECTION_ID',
+  DELETE_SECTION = '@@section/DELETE_SECTION',
+  FETCH_SECTION_BYEXAMANID = '@@section/FETCH_SECTION_BYEXAMANID',
+  FETCH_SECTION_DISPO_BYEXAMANID = '@@section/FETCH_SECTION_DISPO_BYEXAMANID',
+}
+
+export enum SectionActionTypesMsg {
+  POST_SECTION_MSG = 'Le chapitre est ajouté avec succès',
+  PUT_SECTION_MSG = 'opeartion de mise à jour avec succès ',
+}

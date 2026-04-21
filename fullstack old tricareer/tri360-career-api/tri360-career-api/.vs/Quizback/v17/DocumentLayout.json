@@ -1,0 +1,1295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\triweb\\SSO\\tri360-career-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\utlis\\roleclaimstransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:utlis\\roleclaimstransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\utlis\\retourmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:utlis\\retourmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\tricareercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\tricareercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\quizback.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:quizback.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\applicationservice\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\applicationservice\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\answerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\answerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\answerservice\\answerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\answerservice\\answerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\answerservice\\ianswerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\answerservice\\ianswerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\applicationservice\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\applicationservice\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\positionservice\\piplineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\positionservice\\piplineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\userservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\userservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\recruitementprocess\\recruitementprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\recruitementprocess\\recruitementprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\session\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\session\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\recruitementprocess\\irecruitementprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\recruitementprocess\\irecruitementprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\session\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\session\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\responsevalueserivce\\responsevalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\responsevalueserivce\\responsevalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\responsevalueserivce\\iresponsevalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\responsevalueserivce\\iresponsevalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\commentservice\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\commentservice\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\commentservice\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\commentservice\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\recruitementprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\recruitementprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\userservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\userservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\pipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\pipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\recruitementprocesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\recruitementprocesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\piplinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\piplinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\sectionservice.cs\\sectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\sectionservice.cs\\sectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\statuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\positionservice\\ipiplineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\positionservice\\ipiplineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\appwithairesultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\appwithairesultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\applicationbystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\applicationbystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\user\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\user\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\cvdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\cvdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\detailex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\detailex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\roleservice\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\roleservice\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\roleservice\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\roleservice\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\levelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\levelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\levelservice\\levelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\levelservice\\levelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\statusservice\\statusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\statusservice\\statusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\statusservice\\istatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\statusservice\\istatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\levelservice\\ilevelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\levelservice\\ilevelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\questionservice\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\questionservice\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\reponsevalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\reponsevalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\recprocessdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\recprocessdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\responsedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\responsedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\responsevaluedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\responsevaluedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\examanservice\\examanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\examanservice\\examanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\examanservice\\iexamanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\examanservice\\iexamanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\responsevaluecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\responsevaluecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\controllers\\sectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:controllers\\sectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\dto\\sessionsectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:dto\\sessionsectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\models\\reponsedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:models\\reponsedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|c:\\triweb\\sso\\tri360-career-api\\services\\sectionservice.cs\\isectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D93015B-F856-4FE4-BBAF-E21E7CAB4672}|Quizback.csproj|solutionrelative:services\\sectionservice.cs\\isectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAIwKEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:53:55.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RetourMessage.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Utlis\\RetourMessage.cs",
+              "RelativeDocumentMoniker": "Utlis\\RetourMessage.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Utlis\\RetourMessage.cs",
+              "RelativeToolTip": "Utlis\\RetourMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:38:39.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleClaimsTransformer.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Utlis\\RoleClaimsTransformer.cs",
+              "RelativeDocumentMoniker": "Utlis\\RoleClaimsTransformer.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Utlis\\RoleClaimsTransformer.cs",
+              "RelativeToolTip": "Utlis\\RoleClaimsTransformer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:38:40.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IApplicationService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ApplicationService\\IApplicationService.cs",
+              "RelativeDocumentMoniker": "Services\\ApplicationService\\IApplicationService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ApplicationService\\IApplicationService.cs",
+              "RelativeToolTip": "Services\\ApplicationService\\IApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T08:04:24.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AnswerService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\AnswerService\\AnswerService.cs",
+              "RelativeDocumentMoniker": "Services\\AnswerService\\AnswerService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\AnswerService\\AnswerService.cs",
+              "RelativeToolTip": "Services\\AnswerService\\AnswerService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T10:43:58.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Quizback.csproj",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Quizback.csproj",
+              "RelativeDocumentMoniker": "Quizback.csproj",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Quizback.csproj",
+              "RelativeToolTip": "Quizback.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-09-11T08:21:47.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TriCareerContext.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\TriCareerContext.cs",
+              "RelativeDocumentMoniker": "Models\\TriCareerContext.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\TriCareerContext.cs",
+              "RelativeToolTip": "Models\\TriCareerContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T13:03:14.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-09-11T08:20:04.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T07:34:04.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T07:33:53.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ApplicationService\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "Services\\ApplicationService\\ApplicationService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ApplicationService\\ApplicationService.cs",
+              "RelativeToolTip": "Services\\ApplicationService\\ApplicationService.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAIBJwGoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:37:37.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AnswersController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AnswersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AnswersController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AnswersController.cs",
+              "RelativeToolTip": "Controllers\\AnswersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T11:03:13.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IRecruitementProcessService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RecruitementProcess\\IRecruitementProcessService.cs",
+              "RelativeDocumentMoniker": "Services\\RecruitementProcess\\IRecruitementProcessService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RecruitementProcess\\IRecruitementProcessService.cs",
+              "RelativeToolTip": "Services\\RecruitementProcess\\IRecruitementProcessService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T07:52:04.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ApplicationController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:38:00.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAYwMQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T08:40:31.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CommentController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "Controllers\\CommentController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAEBVwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T14:51:09.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAnswerService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\AnswerService\\IAnswerService.cs",
+              "RelativeDocumentMoniker": "Services\\AnswerService\\IAnswerService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\AnswerService\\IAnswerService.cs",
+              "RelativeToolTip": "Services\\AnswerService\\IAnswerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T10:43:48.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PiplineService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\PositionService\\PiplineService.cs",
+              "RelativeDocumentMoniker": "Services\\PositionService\\PiplineService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\PositionService\\PiplineService.cs",
+              "RelativeToolTip": "Services\\PositionService\\PiplineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T09:21:37.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\UserService\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService\\UserService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\UserService\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:13:55.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Session\\SessionService.cs",
+              "RelativeDocumentMoniker": "Services\\Session\\SessionService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Session\\SessionService.cs",
+              "RelativeToolTip": "Services\\Session\\SessionService.cs",
+              "ViewState": "AgIAAPsBAAAAAAAAAAAQwBQCAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T10:55:09.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SessionController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\SessionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SessionController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\SessionController.cs",
+              "RelativeToolTip": "Controllers\\SessionController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAmwGwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T14:42:55.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RecruitementProcessService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RecruitementProcess\\RecruitementProcessService.cs",
+              "RelativeDocumentMoniker": "Services\\RecruitementProcess\\RecruitementProcessService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RecruitementProcess\\RecruitementProcessService.cs",
+              "RelativeToolTip": "Services\\RecruitementProcess\\RecruitementProcessService.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAEBVwGEBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T14:55:36.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\CommentService\\CommentService.cs",
+              "RelativeDocumentMoniker": "Services\\CommentService\\CommentService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\CommentService\\CommentService.cs",
+              "RelativeToolTip": "Services\\CommentService\\CommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T07:44:46.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SessionDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\SessionDto.cs",
+              "RelativeDocumentMoniker": "Dto\\SessionDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\SessionDto.cs",
+              "RelativeToolTip": "Dto\\SessionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T10:29:27.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ISessionService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Session\\ISessionService.cs",
+              "RelativeDocumentMoniker": "Services\\Session\\ISessionService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Session\\ISessionService.cs",
+              "RelativeToolTip": "Services\\Session\\ISessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T10:55:09.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IResponseValueService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ResponseValueSerivce\\IResponseValueService.cs",
+              "RelativeDocumentMoniker": "Services\\ResponseValueSerivce\\IResponseValueService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ResponseValueSerivce\\IResponseValueService.cs",
+              "RelativeToolTip": "Services\\ResponseValueSerivce\\IResponseValueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T10:19:01.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICommentService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\CommentService\\ICommentService.cs",
+              "RelativeDocumentMoniker": "Services\\CommentService\\ICommentService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\CommentService\\ICommentService.cs",
+              "RelativeToolTip": "Services\\CommentService\\ICommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T07:43:52.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "Models\\Session.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Session.cs",
+              "RelativeToolTip": "Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:46:21.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResponseValueService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ResponseValueSerivce\\ResponseValueService.cs",
+              "RelativeDocumentMoniker": "Services\\ResponseValueSerivce\\ResponseValueService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ResponseValueSerivce\\ResponseValueService.cs",
+              "RelativeToolTip": "Services\\ResponseValueSerivce\\ResponseValueService.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAEBVwGQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T10:19:05.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RecruitementProcessController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\RecruitementProcessController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RecruitementProcessController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\RecruitementProcessController.cs",
+              "RelativeToolTip": "Controllers\\RecruitementProcessController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAADgv3AAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T08:48:08.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:47:42.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAD4v20AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:46:48.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T07:43:40.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "Models\\Application.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Application.cs",
+              "RelativeToolTip": "Models\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-26T07:58:01.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\UserService\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService\\IUserService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\UserService\\IUserService.cs",
+              "RelativeToolTip": "Services\\UserService\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:12:47.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RecruitementProcess.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\RecruitementProcess.cs",
+              "RelativeDocumentMoniker": "Models\\RecruitementProcess.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\RecruitementProcess.cs",
+              "RelativeToolTip": "Models\\RecruitementProcess.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T08:13:58.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Pipline.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Pipline.cs",
+              "RelativeDocumentMoniker": "Models\\Pipline.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Pipline.cs",
+              "RelativeToolTip": "Models\\Pipline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-23T10:13:05.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SectionService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\SectionService.cs\\SectionService.cs",
+              "RelativeDocumentMoniker": "Services\\SectionService.cs\\SectionService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\SectionService.cs\\SectionService.cs",
+              "RelativeToolTip": "Services\\SectionService.cs\\SectionService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAA3wIMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T10:37:33.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuestionsController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "Controllers\\QuestionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T10:56:31.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PiplinesController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\PiplinesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PiplinesController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\PiplinesController.cs",
+              "RelativeToolTip": "Controllers\\PiplinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T09:29:17.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StatusController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\StatusController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StatusController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\StatusController.cs",
+              "RelativeToolTip": "Controllers\\StatusController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAEBVwDgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:42:12.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Status.cs",
+              "RelativeDocumentMoniker": "Models\\Status.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Status.cs",
+              "RelativeToolTip": "Models\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T13:48:46.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AiController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AiController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\AiController.cs",
+              "RelativeToolTip": "Controllers\\AiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T11:03:11.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IPiplineService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\PositionService\\IPiplineService.cs",
+              "RelativeDocumentMoniker": "Services\\PositionService\\IPiplineService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\PositionService\\IPiplineService.cs",
+              "RelativeToolTip": "Services\\PositionService\\IPiplineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T09:21:40.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AppWithAiResultDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\AppWithAiResultDto.cs",
+              "RelativeDocumentMoniker": "Dto\\AppWithAiResultDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\AppWithAiResultDto.cs",
+              "RelativeToolTip": "Dto\\AppWithAiResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:45:21.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Level.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Level.cs",
+              "RelativeDocumentMoniker": "Models\\Level.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Level.cs",
+              "RelativeToolTip": "Models\\Level.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T08:34:04.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Categorie.cs",
+              "RelativeDocumentMoniker": "Models\\Categorie.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Categorie.cs",
+              "RelativeToolTip": "Models\\Categorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T08:30:06.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ApplicationByState.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\ApplicationByState.cs",
+              "RelativeDocumentMoniker": "Dto\\ApplicationByState.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\ApplicationByState.cs",
+              "RelativeToolTip": "Dto\\ApplicationByState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T11:06:13.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CvDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\CvDto.cs",
+              "RelativeDocumentMoniker": "Dto\\CvDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\CvDto.cs",
+              "RelativeToolTip": "Dto\\CvDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:45:28.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\User\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Dto\\User\\LoginDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\User\\LoginDto.cs",
+              "RelativeToolTip": "Dto\\User\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:45:03.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DetailEx.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\DetailEx.cs",
+              "RelativeDocumentMoniker": "Dto\\DetailEx.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\DetailEx.cs",
+              "RelativeToolTip": "Dto\\DetailEx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T15:45:30.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Stat.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Stat.cs",
+              "RelativeDocumentMoniker": "Models\\Stat.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Stat.cs",
+              "RelativeToolTip": "Models\\Stat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T13:48:39.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:23:19.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RolesController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:12:01.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LevelService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\LevelService\\LevelService.cs",
+              "RelativeDocumentMoniker": "Services\\LevelService\\LevelService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\LevelService\\LevelService.cs",
+              "RelativeToolTip": "Services\\LevelService\\LevelService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAEBVwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:05:50.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ILevelService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\LevelService\\ILevelService.cs",
+              "RelativeDocumentMoniker": "Services\\LevelService\\ILevelService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\LevelService\\ILevelService.cs",
+              "RelativeToolTip": "Services\\LevelService\\ILevelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:05:44.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RoleService\\RoleService.cs",
+              "RelativeDocumentMoniker": "Services\\RoleService\\RoleService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RoleService\\RoleService.cs",
+              "RelativeToolTip": "Services\\RoleService\\RoleService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBYwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T15:40:17.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RoleService\\IRoleService.cs",
+              "RelativeDocumentMoniker": "Services\\RoleService\\IRoleService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\RoleService\\IRoleService.cs",
+              "RelativeToolTip": "Services\\RoleService\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T15:40:29.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LevelsController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\LevelsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LevelsController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\LevelsController.cs",
+              "RelativeToolTip": "Controllers\\LevelsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:43:11.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "StatusService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\StatusService\\StatusService.cs",
+              "RelativeDocumentMoniker": "Services\\StatusService\\StatusService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\StatusService\\StatusService.cs",
+              "RelativeToolTip": "Services\\StatusService\\StatusService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAEBVwEkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:05:30.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IStatusService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\StatusService\\IStatusService.cs",
+              "RelativeDocumentMoniker": "Services\\StatusService\\IStatusService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\StatusService\\IStatusService.cs",
+              "RelativeToolTip": "Services\\StatusService\\IStatusService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T07:05:28.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "QuestionService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\QuestionService\\QuestionService.cs",
+              "RelativeDocumentMoniker": "Services\\QuestionService\\QuestionService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\QuestionService\\QuestionService.cs",
+              "RelativeToolTip": "Services\\QuestionService\\QuestionService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAEBVwOAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T12:31:52.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ReponseValue.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\ReponseValue.cs",
+              "RelativeDocumentMoniker": "Models\\ReponseValue.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\ReponseValue.cs",
+              "RelativeToolTip": "Models\\ReponseValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:20:21.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RecProcessDTO.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\RecProcessDTO.cs",
+              "RelativeDocumentMoniker": "Dto\\RecProcessDTO.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\RecProcessDTO.cs",
+              "RelativeToolTip": "Dto\\RecProcessDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T08:21:46.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ResponseValueDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\ResponseValueDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ResponseValueDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\ResponseValueDto.cs",
+              "RelativeToolTip": "Dto\\ResponseValueDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T10:19:56.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ResponseDetailController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ResponseDetailController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResponseDetailController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ResponseDetailController.cs",
+              "RelativeToolTip": "Controllers\\ResponseDetailController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T12:55:56.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Email\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\Email\\EmailService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\Email\\EmailService.cs",
+              "RelativeToolTip": "Services\\Email\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T08:49:31.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwDwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T08:50:27.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IExamanService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ExamanService\\IExamanService.cs",
+              "RelativeDocumentMoniker": "Services\\ExamanService\\IExamanService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ExamanService\\IExamanService.cs",
+              "RelativeToolTip": "Services\\ExamanService\\IExamanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T14:21:12.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ResponseValueController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ResponseValueController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResponseValueController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\ResponseValueController.cs",
+              "RelativeToolTip": "Controllers\\ResponseValueController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAtwDsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T10:17:44.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ExamanService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ExamanService\\ExamanService.cs",
+              "RelativeDocumentMoniker": "Services\\ExamanService\\ExamanService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\ExamanService\\ExamanService.cs",
+              "RelativeToolTip": "Services\\ExamanService\\ExamanService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T14:21:14.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "SectionsController.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\SectionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SectionsController.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Controllers\\SectionsController.cs",
+              "RelativeToolTip": "Controllers\\SectionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T10:55:55.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "SessionSectionDto.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\SessionSectionDto.cs",
+              "RelativeDocumentMoniker": "Dto\\SessionSectionDto.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Dto\\SessionSectionDto.cs",
+              "RelativeToolTip": "Dto\\SessionSectionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T07:53:13.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ReponseDetail.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Models\\ReponseDetail.cs",
+              "RelativeDocumentMoniker": "Models\\ReponseDetail.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Models\\ReponseDetail.cs",
+              "RelativeToolTip": "Models\\ReponseDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:20:22.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ISectionService.cs",
+              "DocumentMoniker": "C:\\triweb\\SSO\\tri360-career-api\\Services\\SectionService.cs\\ISectionService.cs",
+              "RelativeDocumentMoniker": "Services\\SectionService.cs\\ISectionService.cs",
+              "ToolTip": "C:\\triweb\\SSO\\tri360-career-api\\Services\\SectionService.cs\\ISectionService.cs",
+              "RelativeToolTip": "Services\\SectionService.cs\\ISectionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T10:37:35.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
